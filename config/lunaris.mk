@@ -141,6 +141,7 @@ PRODUCT_PACKAGES += \
     LMOFreeform \
     LMOFreeformSidebar \
     LunarisLockStyles \
+    LunarisMarkup \
     LunarisMonet \
     OmniJaws \
     OmniStyle \
@@ -240,7 +241,7 @@ ifeq ($(filter $(LINEAGE_BUILD), \
     stallion yogi kodiak grizzly cubs \
     ),)
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildFingerprint=google/bluejay_beta/bluejay:CANARY/ZP11.260918.007/16484274:user/release-keys
+    BuildFingerprint=google/kodiak_beta/kodiak:17/DP11.261109.008.A1/17161117:user/release-keys
 endif
 endif
 
